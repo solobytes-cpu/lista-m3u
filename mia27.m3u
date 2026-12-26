@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="LA 1" tvg-name="ES: LA 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_1.png" group-title="ES | TOP CANALES VIP",ES: LA 1
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/648.m3u8
+#EXTINF:-1 tvg-id="La 2" tvg-name="ES: LA 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/LA_2.png" group-title="ES | TOP CANALES VIP",ES: LA 2
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/649.m3u8
+#EXTINF:-1 tvg-id="ANTENA 3" tvg-name="ES: ANTENA 3" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Antena_3.png" group-title="ES | GENERAL",ES: ANTENA 3
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5555
+#EXTINF:-1 tvg-id="c4.movistarplus.es" tvg-name="ES: CUATRO" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Cuatro.png" group-title="ES | GENERAL",ES: CUATRO
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5588
+#EXTINF:-1 tvg-id="t5.movistarplus.es" tvg-name="ES: TELECINCO" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Telecinco.png" group-title="ES | TOP CANALES VIP",ES: TELECINCO
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/647.m3u8
+#EXTINF:-1 tvg-id="sexta.movistarplus.es" tvg-name="ES: LA SEXTA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/La_Sexta.png" group-title="ES | GENERAL",ES: LA SEXTA
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5625
+#EXTINF:-1 tvg-id="cansur.movistarplus.es" tvg-name="ES: CANAL SUR ANDALUCÍA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Canal_Sur_Andalucia.png" group-title="ES | OTHERS",ES: CANAL SUR ANDALUCÍA
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5576
+#EXTINF:-1 tvg-id="mplus.movistarplus.es" tvg-name="ES: MOVISTAR PLUS+" tvg-logo="https://docdog.top/logo/countries/spain/movistar/MPLUS.png" group-title="ES | CULTURA VIP",ES: MOVISTAR PLUS+
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/87109.m3u8
+#EXTINF:-1 tvg-id="morig.movistarplus.es" tvg-name="ES: M+ ORIGINALES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Originales.png" group-title="ES | CINE & SERIES VIP",ES: M+ ORIGINALES
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/87107.m3u8
+#EXTINF:-1 tvg-id="cpacci.movistarplus.es" tvg-name="ES: M+ ACCIÓN" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Accion.png" group-title="ES | CINE & SERIES",ES: M+ ACCIÓN
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5632
+#EXTINF:-1 tvg-id="cpcome.movistarplus.es" tvg-name="ES: M+ COMEDIA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Comedia.png" group-title="ES | CINE & SERIES",ES: M+ COMEDIA
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5636
+#EXTINF:-1 tvg-id="mclas.movistarplus.es" tvg-name="ES: M+ CLÁSICOS" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Clasicos.png" group-title="ES | CINE & SERIES",ES: M+ CLÁSICOS
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5634
+#EXTINF:-1 tvg-id="dcesp.movistarplus.es" tvg-name="ES: M+ CINE ESPAÑOL" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Cine_Espaol.png" group-title="ES | CINE & SERIES",ES: M+ CINE ESPAÑOL
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5633
+#EXTINF:-1 tvg-id="HOLLYWOOD" tvg-name="ES: HOLLYWOOD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Hollywood.png" group-title="ES | CINE & SERIES",ES: HOLLYWOOD
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5619
+#EXTINF:-1 tvg-id="Disney Channel" tvg-name="ES: DISNEY CHANNEL" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Disney_Channel.png" group-title="ES | NINOS",ES: DISNEY CHANNEL
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5596
+#EXTINF:-1 tvg-id="natgeo.movistarplus.es" tvg-name="ES: NATIONAL GEOGRAPHIC" tvg-logo="https://docdog.top/logo/countries/spain/movistar/National_Geographic.png" group-title="ES | CULTURA",ES: NATIONAL GEOGRAPHIC
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5714
+#EXTINF:-1 tvg-id="Nova" tvg-name="ES: NOVA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Nova.png" group-title="ES | GENERAL",ES: NOVA
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5723
+#EXTINF:-1 tvg-id="neox.movistarplus.es" tvg-name="ES: NEOX" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Neox.png" group-title="ES | GENERAL",ES: NEOX
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5718
+#EXTINF:-1 tvg-id="natgw.movistarplus.es" tvg-name="ES: NAT GEO WILD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Nat_Geo_Wild.png" group-title="ES | CULTURA",ES: NAT GEO WILD
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/5715
+#EXTINF:-1 tvg-id="mdoc.movistarplus.es" tvg-name="ES: M+ DOCUMENTALES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/M_Documentales.png" group-title="ES | CULTURA",ES: M+ DOCUMENTALES
+http://neospaxy.top:8080/8141768508294/fa788c17cffa/57284
